@@ -20,7 +20,7 @@ function App() {
       {/* <BrokenForm /> */}
       {/* <TabsDemo /> */}
       {/* <InventoryDashboard /> */}
-      <Toggle />
+      {/* <Toggle /> */}
 
     </div>
   );
